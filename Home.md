@@ -1,0 +1,1 @@
+Buenas, el objetivo de este archivo es meramente de registro, la información que esta aquí es exclusivamente profesional y académica, no se mencionara datos sobre las vidas personales de los involucrados y solo se mencionaran los eventos relacionados al colegio. Dicho esto, esperamos que les sea útil.
